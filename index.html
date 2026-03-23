@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Public API Playground | Dashboard</title>
+    <meta name="description"
+        content="A modern, responsive dashboard showcasing various public API integrations using Vanilla JavaScript.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="background-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <main class="container">
+        <header>
+            <h1>API <span>Playground</span></h1>
+            <p>Exploring the web, one endpoint at a time.</p>
+        </header>
+
+        <div class="grid">
+            <!-- Dog Finder Card -->
+            <section id="dog-card" class="card">
+                <div class="card-header">
+                    <h2>Dog Finder</h2>
+                    <span class="badge">Animals</span>
+                </div>
+                <div class="card-content" id="dog-content">
+                    <div class="loader">Loading...</div>
+                </div>
+                <div class="card-footer">
+                    <button id="copy-dog-url" class="btn secondary">Copy URL</button>
+                    <button id="refresh-dog" class="btn primary">New Dog</button>
+                </div>
+            </section>
+
+            <!-- Joke Generator Card -->
+            <section id="joke-card" class="card">
+                <div class="card-header">
+                    <h2>Joke Generator</h2>
+                    <span class="badge">Funny</span>
+                </div>
+                <div class="card-content" id="joke-content">
+                    <div class="loader">Loading...</div>
+                </div>
+                <div class="card-footer">
+                    <button id="next-joke" class="btn primary">Next Joke</button>
+                </div>
+            </section>
+
+            <!-- Random User Card -->
+            <section id="user-card" class="card">
+                <div class="card-header">
+                    <h2>Random User</h2>
+                    <span class="badge">Identity</span>
+                </div>
+                <div class="card-content" id="user-content">
+                    <div class="loader">Loading...</div>
+                </div>
+                <div class="card-footer">
+                    <button id="refresh-user" class="btn primary">New User</button>
+                </div>
+            </section>
+
+            <!-- Post Explorer Card -->
+            <section id="post-card" class="card">
+                <div class="card-header">
+                    <h2>Opinions around the world</h2>
+                    <span class="badge">Feedback</span>
+                </div>
+                <div class="card-content" id="post-content">
+                    <div class="loader">Loading...</div>
+                </div>
+                <div class="card-footer">
+                    <button id="random-post" class="btn primary">Get Random Post</button>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <p>&copy; 2026 API Playground. Built with Vanilla JS & CSS Grid.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
